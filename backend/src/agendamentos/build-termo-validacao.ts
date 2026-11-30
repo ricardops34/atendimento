@@ -261,7 +261,7 @@ export function buildPdfTermoValidacao(dto: TermoValidacaoDto): Promise<Buffer> 
     });
 
     doc.font('Helvetica').fontSize(9).fillColor(PRETO)
-      .text(dto.coordenadorCliente || '', startX + 4, y0 + 8, { width: aceiteCols[0].width - 8 });
+      .text(dto.responsavelValidacao || dto.coordenadorCliente || '', startX + 4, y0 + 8, { width: aceiteCols[0].width - 8 });
     doc.text(ultimoApontamento, startX + aceiteCols[0].width + aceiteCols[1].width + 4, y0 + 8, { width: aceiteCols[2].width - 8 });
     doc.y = y0 + 30;
 

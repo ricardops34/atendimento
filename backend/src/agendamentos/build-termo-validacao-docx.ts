@@ -162,7 +162,7 @@ export async function buildDocxTermoValidacao(dto: TermoValidacaoDto): Promise<B
     children: [headerCell('Aprovado por', 45), headerCell('Assinatura', 35), headerCell('Data', 20)],
   });
   const aceiteRow = new TableRow({
-    children: [textCell(dto.coordenadorCliente || '', 45), textCell('', 35), textCell(ultimoApontamento, 20)],
+    children: [textCell(dto.responsavelValidacao || dto.coordenadorCliente || '', 45), textCell('', 35), textCell(ultimoApontamento, 20)],
   });
   const aceiteTable = new Table({ width: { size: 100, type: WidthType.PERCENTAGE }, rows: [aceiteHeaderRow, aceiteRow] });
 
